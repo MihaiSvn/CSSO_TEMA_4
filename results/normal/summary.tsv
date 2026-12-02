@@ -1,0 +1,6 @@
+day	jobs	invalid	sum_max_steps	overflows	duration_ms
+1	12	0	3703	0	39
+2	120	0	65969	0	615
+3	401	3	158839	1	645
+4	30	0	21089	0	1346
+5	1500	0	432842	0	58
