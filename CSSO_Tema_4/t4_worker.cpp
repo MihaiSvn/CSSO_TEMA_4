@@ -2,7 +2,7 @@
  * t4_worker.exe <session> <worker_id> <results_dir> [--delay-ms T] [--no-job-log]
  *
  * =====================================================================================
- *  IDEEA GENERALA (citeste asta intai)
+ *  IDEEA GENERALA
  * =====================================================================================
  *  Workerul este un "muncitor". Face mereu acelasi lucru intr-o bucla:
  *     1. asteapta sa apara un job pe banda (coada ring din memoria partajata)
